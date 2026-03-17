@@ -1,0 +1,7 @@
+{
+  "name": "SonicSculpt 3D",
+  "description": "Transform your voice and music into real-time 3D crystalline sculptures and 2D generative art.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
